@@ -1,3 +1,4 @@
+To upload database dump of blogs to s3, run the following script:
 ```ruby
 databases = ['project1_development']
 databases.each do |database|
