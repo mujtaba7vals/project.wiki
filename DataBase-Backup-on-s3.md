@@ -1,4 +1,4 @@
-databases = ['project1_development']
+`databases = ['project1_development']
 databases.each do |database|
   mysql_dump_command = "mysqldump #{database}"
   mysql_dump_command +=" -uroot"
@@ -26,4 +26,4 @@ databases.each do |database|
   obj       = s3_bucket.objects[File.basename(compressed_dump_file)]
   obj.write Pathname.new compressed_dump_file
 
-end
+end`
